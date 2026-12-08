@@ -1,0 +1,6 @@
+{
+  "name": "AOI PAWS",
+  "description": "Sistem Informasi Geospasial Pemetaan dan Penilaian Kelayakan Pet Shop di Kota Pangkalpinang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
